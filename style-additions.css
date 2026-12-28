@@ -520,3 +520,151 @@ body {
   from { top: -5%; }
   to { top: 105%; }
 }
+
+/* Increase supporting copy and compact labels for easier reading. */
+body { font-size: 18px; }
+.wordmark { font-size: 18px; }
+.topbar nav, .top-cta, .button, .text-link { font-size: 16px; }
+.eyebrow, .section-label { font-size: 15px; }
+.hero-foot, .metrics small, .role-type, .role-summary, .project p,
+.tool-groups p, .toolkit-grid > div:first-child > p, .edu-row p,
+.edu-row > span, .edu-row > strong { font-size: 16px; }
+.intro { font-size: 21px; line-height: 1.75; }
+.about-text { font-size: 19px; line-height: 1.85; }
+.role-date { font-size: 17px; }
+.role-date span, .project-top, .project-note, .contact-links, footer,
+.credential-date, .credential small, .cert-row span, .proof-heading span,
+.proof-item span, .earlier-head > p, .repo-link, .proof-links,
+.tag-list span, .stack span { font-size: 15px; }
+.role ul, .work-head p { font-size: 17px; }
+.tool-groups > div > span { font-size: 15px; }
+.role h3, .edu-row h3 { font-size: 22px; }
+.project h3 { font-size: 19px; }
+.credential strong { font-size: 19px; }
+.company-logo b { font-size: 20px; }
+.company-logo small { font-size: 13px; }
+.terminal-hint { font-size: 15px; }
+.architecture-head, .architecture-foot, .architecture-card > span,
+.architecture-card small, .boot-meter, .system-state { font-size: 14px; }
+.architecture-card strong { font-size: 19px; }
+.graph-ai span { font-size: 14px; }
+.graph-flow span { font-size: 13px; }
+.graph-bars b { font-size: 17px; }
+.art-caption { font-size: 16px; }
+
+@media (max-width: 760px) {
+  .section-label { font-size: 15px; }
+  .hero-foot { font-size: 14px; }
+  .role h3, .edu-row h3 { font-size: 20px; }
+  .project h3 { font-size: 19px; }
+}
+
+@media (max-width: 450px) {
+  .hero-foot { font-size: 14px; }
+  .terminal-hint { font-size: 14px; }
+}
+
+/* Keep small labels readable across the profile, proof cards, and diagrams. */
+.node { font-size: 11px; }
+.core span { font-size: 25px; }
+.core small { font-size: 11px; }
+.art-caption span { font-size: 10px; }
+.metrics strong { font-size: 29px; }
+.metrics strong span { font-size: 19px; }
+.proof-heading strong { font-size: 18px; }
+.proof-heading span, .proof-item span { font-size: 11px; }
+.proof-item b { font-size: 23px; }
+.credential-layout > div:first-child > p { font-size: 13px; }
+.credential-date { font-size: 11px; }
+.credential small { font-size: 11px; }
+.portrait-tag { font-size: 11px; }
+.portrait-caption span, .portrait-caption small, .portrait-index { font-size: 11px; }
+.portrait-caption strong { font-size: 20px; }
+footer { font-size: 12px; }
+footer > a:last-child { font-size: 11px; }
+
+/* Compact the page rhythm and return the type scale to a balanced reading size. */
+body { font-size: 16px; }
+.topbar { height: 60px; }
+.topbar nav, .top-cta, .button, .text-link { font-size: 12px; }
+.hero { min-height: 0; padding-top: 42px; padding-bottom: 44px; gap: 34px; }
+.hero-identity { gap: 15px; margin-bottom: 17px; }
+.hero-portrait { width: 136px; height: 136px; object-position: center 24%; }
+.hero h1 { font-size: clamp(42px, 5.2vw, 64px); margin: 19px 0 14px; }
+.intro { font-size: 16px; line-height: 1.65; }
+.hero-actions { flex-wrap: wrap; gap: 14px 18px; margin-top: 19px; }
+.hero-art { height: 320px; }
+.section { padding-top: 58px; padding-bottom: 58px; }
+.about-body { margin-top: 30px; gap: 5vw; }
+.about-text { font-size: 15px; line-height: 1.7; }
+.work-head { margin-top: 28px; margin-bottom: 19px; }
+.work-head p { font-size: 13px; }
+.role { padding: 18px 0; gap: 28px; }
+.role-date { font-size: 13px; }
+.role-date span { font-size: 11px; }
+.role h3, .edu-row h3 { font-size: 20px; }
+.role-type { font-size: 12px; }
+.role-summary { font-size: 12px; }
+.role ul { font-size: 13px; line-height: 1.7; }
+.company-logo { width: 108px; min-height: 42px; margin-top: 9px; }
+.company-logo b { font-size: 17px; }
+.company-logo small { font-size: 10px; }
+.project { padding: 13px; }
+.project-top, .project-note, .repo-link { font-size: 11px; }
+.project h3 { font-size: 17px; }
+.project p { font-size: 12px; line-height: 1.65; }
+.project-image-wrap { height: 170px; }
+.project-image { object-fit: contain; background: #f4f6f8; }
+.critical-art { height: 126px; }
+.critical-art img { object-fit: contain; background: #101d32; }
+.critical-stat { font-size: 25px; }
+.critical-stat small { font-size: 12px; }
+.stack span, .tag-list span { font-size: 11px; }
+.toolkit-grid { margin-top: 30px; gap: 5vw; }
+.toolkit-grid > div:first-child > p, .tool-groups p { font-size: 12px; }
+.tool-groups > div > span { font-size: 11px; }
+.edu-row { margin-top: 22px; }
+.edu-row p, .edu-row > span, .edu-row > strong { font-size: 12px; }
+.credential-layout { margin-top: 28px; }
+.credential-layout > div:first-child > p { font-size: 12px; }
+.credential { padding: 10px; }
+.credential-date, .credential small { font-size: 10px; }
+.credential strong { font-size: 14px; }
+.proof-strip { padding-top: 17px; padding-bottom: 17px; }
+.proof-heading span, .proof-item span { font-size: 10px; }
+.proof-heading strong { font-size: 16px; }
+.proof-item b { font-size: 20px; }
+.contact { padding-top: 52px; }
+.contact-links, footer, footer > a:last-child { font-size: 10px; }
+.terminal-hint { font-size: 12px; }
+.architecture-head, .architecture-foot, .architecture-card > span,
+.architecture-card small, .boot-meter, .system-state { font-size: 10px; }
+.architecture-card strong { font-size: 15px; }
+.art-caption { font-size: 12px; }
+.art-caption span { font-size: 10px; }
+.node { font-size: 9px; }
+.core span { font-size: 22px; }
+.core small { font-size: 9px; }
+.portrait-caption strong { font-size: 18px; }
+.portrait-caption span, .portrait-caption small, .portrait-index, .portrait-tag { font-size: 10px; }
+
+@media (max-width: 760px) {
+  .hero { padding-top: 34px; padding-bottom: 42px; gap: 24px; }
+  .hero-art { height: 290px; }
+  .section { padding-top: 46px; padding-bottom: 46px; }
+  .about-body { gap: 20px; }
+  .project-image-wrap { height: 185px; }
+  .critical-art { height: 145px; }
+  .hero-portrait { width: 120px; height: 120px; }
+}
+
+@media (max-width: 450px) {
+  .hero-portrait { width: 104px; height: 104px; }
+  .hero h1 { font-size: 42px; }
+  .hero-actions { align-items: flex-start; }
+  .section { padding-top: 38px; padding-bottom: 38px; }
+  .section-label { font-size: 11px; }
+  .hero-foot { font-size: 10px; }
+  .hero-art { height: 280px; }
+  .project-image-wrap { height: 165px; }
+}

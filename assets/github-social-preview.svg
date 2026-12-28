@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title description">
+  <title id="title">Eshika Gupta — Software Engineer Portfolio</title>
+  <desc id="description">A technical portfolio preview showing backend systems, distributed data, and AI retrieval work.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf2f6"/>
+      <stop offset="1" stop-color="#dfe8f1"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142641"/>
+      <stop offset="1" stop-color="#0b172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g opacity=".32" stroke="#9eb2c7" stroke-width="1">
+    <path d="M0 64H1280M0 128H1280M0 192H1280M0 256H1280M0 320H1280M0 384H1280M0 448H1280M0 512H1280M0 576H1280"/>
+    <path d="M64 0V640M128 0V640M192 0V640M256 0V640M320 0V640M384 0V640M448 0V640M512 0V640M576 0V640M640 0V640M704 0V640M768 0V640M832 0V640M896 0V640M960 0V640M1024 0V640M1088 0V640M1152 0V640M1216 0V640"/>
+  </g>
+  <rect x="44" y="42" width="1192" height="556" rx="22" fill="#f7f9fb" stroke="#cbd7e2"/>
+  <rect x="44" y="42" width="1192" height="45" rx="22" fill="#e6edf4"/>
+  <path d="M44 66a24 24 0 0 1 24-24h1144a24 24 0 0 1 24 24v21H44z" fill="#e6edf4"/>
+  <circle cx="72" cy="65" r="6" fill="#e47c72"/><circle cx="94" cy="65" r="6" fill="#e7bd63"/><circle cx="116" cy="65" r="6" fill="#78b98d"/>
+  <text x="150" y="70" fill="#607287" font-family="Menlo,Consolas,monospace" font-size="16">eshika-portfolio / systems that scale</text>
+  <text x="92" y="177" fill="#2463eb" font-family="Menlo,Consolas,monospace" font-size="20" letter-spacing="1.5">ESHIKA GUPTA  /  SOFTWARE ENGINEER</text>
+  <text x="92" y="248" fill="#111b2a" font-family="Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Building the systems</text>
+  <text x="92" y="313" fill="#2463eb" font-family="Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">behind what’s next.</text>
+  <text x="96" y="366" fill="#586b80" font-family="Menlo,Consolas,monospace" font-size="18">BACKEND  ·  DISTRIBUTED DATA  ·  CLOUD  ·  AI / RAG</text>
+  <rect x="92" y="421" width="132" height="42" rx="4" fill="#101d32"/>
+  <text x="108" y="448" fill="#d7ff65" font-family="Menlo,Consolas,monospace" font-size="17">50M+ / day</text>
+  <rect x="238" y="421" width="130" height="42" rx="4" fill="#eaf0f5" stroke="#cbd7e2"/>
+  <text x="249" y="448" fill="#30465f" font-family="Menlo,Consolas,monospace" font-size="16">6.7 years</text>
+  <text x="96" y="540" fill="#8796a6" font-family="Menlo,Consolas,monospace" font-size="15">eshika159.github.io</text>
+  <rect x="694" y="125" width="482" height="422" rx="12" fill="url(#panel)" stroke="#294463"/>
+  <g stroke="#6e8ba8" stroke-opacity=".18" stroke-width="1">
+    <path d="M694 167H1176M694 209H1176M694 251H1176M694 293H1176M694 335H1176M694 377H1176M694 419H1176M694 461H1176M694 503H1176"/>
+    <path d="M736 125V547M778 125V547M820 125V547M862 125V547M904 125V547M946 125V547M988 125V547M1030 125V547M1072 125V547M1114 125V547M1156 125V547"/>
+  </g>
+  <text x="724" y="160" fill="#92aac1" font-family="Menlo,Consolas,monospace" font-size="14" letter-spacing="1">SYSTEM MAP  /  PRODUCTION</text>
+  <g fill="#192e49" stroke="#4a6986">
+    <rect x="724" y="192" width="190" height="78" rx="6"/>
+    <rect x="956" y="192" width="190" height="78" rx="6"/>
+    <rect x="724" y="314" width="190" height="78" rx="6"/>
+    <rect x="956" y="314" width="190" height="78" rx="6"/>
+  </g>
+  <g font-family="Menlo,Consolas,monospace">
+    <text x="742" y="217" fill="#48c4e8" font-size="13">01 / INGEST</text>
+    <text x="742" y="246" fill="#f2f7fc" font-family="Arial,sans-serif" font-size="21" font-weight="700">Spring APIs</text>
+    <text x="974" y="217" fill="#48c4e8" font-size="13">02 / STREAM</text>
+    <text x="974" y="246" fill="#f2f7fc" font-family="Arial,sans-serif" font-size="21" font-weight="700">Kafka events</text>
+    <text x="742" y="339" fill="#48c4e8" font-size="13">03 / COMPUTE</text>
+    <text x="742" y="368" fill="#f2f7fc" font-family="Arial,sans-serif" font-size="21" font-weight="700">AWS EMR</text>
+    <text x="974" y="339" fill="#48c4e8" font-size="13">04 / DATA</text>
+    <text x="974" y="368" fill="#f2f7fc" font-family="Arial,sans-serif" font-size="21" font-weight="700">Redis · S3</text>
+  </g>
+  <path d="M914 231h42M914 353h42M819 270v44M1051 270v44" stroke="#48c4e8" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="935" cy="231" r="4" fill="#d7ff65"/><circle cx="935" cy="353" r="4" fill="#d7ff65"/>
+  <rect x="724" y="428" width="422" height="84" rx="6" fill="#0d1a2d" stroke="#294463"/>
+  <text x="744" y="454" fill="#92aac1" font-family="Menlo,Consolas,monospace" font-size="13">FOCUS AREAS</text>
+  <text x="744" y="483" fill="#d7ff65" font-family="Menlo,Consolas,monospace" font-size="16">Reliability  ·  Security  ·  Retrieval</text>
+  <circle cx="1134" cy="154" r="5" fill="#d7ff65"/>
+  <text x="1117" y="158" fill="#c4d3e1" font-family="Menlo,Consolas,monospace" font-size="12" text-anchor="end">ONLINE</text>
+</svg>
